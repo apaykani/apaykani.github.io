@@ -7,6 +7,22 @@ nav_order: 6
 ---
 
 <p class="pg-intro">We welcome enquiries from people interested in scientific computing, machine learning and the physics of energy and propulsion.</p>
+ 
+<h2>Research Assistant opportunities</h2>
+<div class="pg-opportunities">
+  <section class="pg-opening" aria-labelledby="research-assistant">
+    <div class="pg-opening-label"><strong>Applications open</strong>Royal Society ISPF</div>
+    <div>
+      <h3 id="research-assistant">Research Assistant in Computational and Data-Driven Modelling of Fluid Flows</h3>
+      <p>Computational fluid dynamics and machine learning for liquid ammonia sprays, in collaboration with Kyushu University, Japan.</p>
+      <p class="pg-details"><strong>Contract:</strong> Full-time, 12 months<br>
+      <strong>Salary:</strong> £39,187–£39,802 per annum<br>
+      <strong>Deadline:</strong> 14 December 2026, 23:55 GMT · Ref. 11929</p>
+      <p><a href="https://qmul-jobs.tal.net/vx/appcentre-ext/brand-4/spa-1/candidate/so/pm/1/pl/3/opp/11929-Research-Assistant-in-Computational-and-Data-Driven-Modelling-of-Fluid-Flows/en-GB">Position details and how to apply</a></p>
+    </div>
+  </section>
+</div>
+
 
 <h2>PhD opportunities</h2>
 <div class="pg-opportunities">

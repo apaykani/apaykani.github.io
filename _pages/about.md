@@ -28,6 +28,16 @@ social: false
   </figure>
 </div>
 
+<section class="pg-section" aria-labelledby="selected-work">
+  <h2 id="selected-work">Selected work</h2>
+  <h3>When can a combustion simulation trust a learned model?</h3>
+  <p>Cihat Emre Üstün and Amin Paykani studied how an ensemble of models can estimate chemical source terms and the uncertainty in those estimates during an ignition calculation.</p>
+  <p><a href="https://doi.org/10.1016/j.proci.2025.105896">Read the paper in <i>Proceedings of the Combustion Institute</i></a></p>
+  <h3>ASCEND doctoral network</h3>
+  <p>Amin Paykani coordinates ASCEND from Queen Mary. The €3.7 million Horizon Europe network brings together six institutions to train 12 doctoral researchers in reactive-flow modelling, scientific machine learning and high-performance computing. The programme begins in March 2027.</p>
+  <p><a href="https://cordis.europa.eu/project/id/101312072">Project and partners on CORDIS</a></p>
+</section>
+
 <section class="pg-section" aria-labelledby="research-themes">
   <h2 id="research-themes">Research themes</h2>
   <div class="pg-themes">
@@ -52,6 +62,10 @@ social: false
 
 <section class="pg-section" aria-labelledby="recent-news">
   <h2 id="recent-news">Recent news</h2>
+  <div class="pg-news-row">
+    <time datetime="2026-11">Nov 2026</time>
+    <p>Amin Paykani served on the organising committee for the 2026 H₂ Summit in Cork, Ireland.</p>
+  </div>
   <div class="pg-news-row">
     <time datetime="2026-07">Jul 2026</time>
     <p><a href="https://www.sems.qmul.ac.uk/news/7518/queen-mary-to-lead-3-7m-european-doctoral-network-advancing-ai-accelerated-modelling-for-clean-energy-and-propulsion/">Queen Mary to lead the €3.7M ASCEND doctoral network</a>, coordinated by the group, on AI-accelerated modelling for clean energy and propulsion.</p>

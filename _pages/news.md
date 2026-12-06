@@ -29,13 +29,13 @@ nav_order: 6
 <div class="newslist">
 
   <div class="newsitem">
-    <div class="newsdate">Apr 2027</div>
+    <div class="newsdate">Apr 2027 (forthcoming)</div>
     <div class="newsbody">Queen Mary will host the <b>Applied Energy Symposium — AIXEnergy 2027</b>.</div>
   </div>
 
   <div class="newsitem">
     <div class="newsdate">Nov 2026</div>
-    <div class="newsbody">Serving on the organising committee of <b>The 2026 H2 Summit</b>, Cork, Ireland.</div>
+    <div class="newsbody">Amin Paykani served on the organising committee for the <b>2026 H₂ Summit</b> in Cork, Ireland.</div>
   </div>
 
   <div class="newsitem">

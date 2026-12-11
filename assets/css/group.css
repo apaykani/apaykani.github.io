@@ -121,30 +121,32 @@ body {
 }
 .pg-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 172px;
-  gap: 3.5rem;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 2.5rem;
   align-items: start;
 }
 .pg-portrait {
   margin: 0;
 }
 .pg-portrait img {
-  width: 172px;
-  height: 196px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 240 / 274;
+  display: block;
   object-fit: cover;
   object-position: center top;
   border-radius: 2px;
 }
 .pg-portrait figcaption {
   margin-top: 0.65rem;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.45;
   color: var(--pg-muted);
 }
 .pg-portrait figcaption strong {
   color: var(--pg-ink);
   display: block;
-  font-size: 16px;
+  font-size: 19px;
 }
 .pg-links {
   display: flex;
@@ -352,12 +354,12 @@ body {
     font-size: 25px;
   }
   .pg-hero {
-    grid-template-columns: minmax(0, 1fr) 130px;
+    grid-template-columns: minmax(0, 1fr) 180px;
     gap: 1.5rem;
   }
   .pg-portrait img {
-    width: 130px;
-    height: 150px;
+    width: 100%;
+    height: auto;
   }
   .pg-lead {
     font-size: 21px;
@@ -382,16 +384,15 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
   .pg-portrait {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
+    display: block;
+    max-width: 200px;
   }
   .pg-portrait img {
-    width: 82px;
-    height: 96px;
+    width: 100%;
+    height: auto;
   }
   .pg-portrait figcaption {
-    margin: 0;
+    margin-top: 0.65rem;
   }
   .pg-themes {
     grid-template-columns: minmax(0, 1fr);
@@ -472,3 +473,22 @@ footer.fixed-bottom a {
 #selected-work p { max-width: 66ch; }
 #selected-work h3:not(:first-of-type) { margin-top: 1.6rem; }
 #selected-work a { text-decoration: underline; }
+
+/* Homepage news: manual vertical scrolling, with keyboard access. */
+.pg-news-scroll {
+  max-height: 320px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-right: 1rem;
+  border-top: 1px solid var(--pg-line);
+  border-bottom: 1px solid var(--pg-line);
+}
+.pg-news-scroll:focus-visible {
+  outline: 2px solid var(--pg-accent);
+  outline-offset: 3px;
+}
+.pg-news-scroll .pg-news-row:last-child { border-bottom: 0; }
+.post .pg-news-upcoming { font-size: 17px; margin: 1.25rem 0 0.25rem; }
+@media (max-width: 575px) {
+  .pg-news-scroll { max-height: 360px; padding-right: 0.6rem; }
+}

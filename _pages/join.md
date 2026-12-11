@@ -37,19 +37,21 @@ nav_order: 6
     </div>
   </section>
   <section class="pg-opening" aria-labelledby="dyson-phd">
-    <div class="pg-opening-label"><strong>Forthcoming</strong>EPSRC IDLA<br>Dyson Institute</div>
+    <div class="pg-opening-label"><strong>Applications open</strong>EPSRC IDLA<br>Dyson</div>
     <div>
-      <h3 id="dyson-phd">Machine Learning-Driven Thermal Optimisation for High-Power-Density Electric Motors</h3>
-      <p>Computational modelling and machine learning to improve the cooling of compact electric motors, in collaboration with the Dyson Institute.</p>
-      <p class="pg-details"><strong>Expected start:</strong> October 2027. Formal advertisement and funding details to follow; expressions of interest are welcome.</p>
-      <p><a href="mailto:a.paykani@qmul.ac.uk?subject=Dyson%20IDLA%20PhD%20enquiry">Enquire about this project</a></p>
+      <h3 id="dyson-phd">Machine Learning-Driven Thermal Optimisation for High-Power Density Electric Motors</h3>
+      <p>Four-year funded PhD in collaboration with Dyson Technology, combining experiments, CFD and physics-informed machine learning to develop direct oil-cooling solutions for electric motor windings.</p>
+      <p class="pg-details"><strong>Start:</strong> October 2027<br><strong>Deadline:</strong> 28 February 2027<br><strong>Funding:</strong> £23,805 annual stipend and tuition fees at the Home rate. See the advert for eligibility and funding conditions.</p>
+      <p><a href="https://www.findaphd.com/phds/project/machine-learning-driven-thermal-optimisation-for-high-power-density-electric-motors/?p203875">Project details and how to apply (FindAPhD)</a></p>
     </div>
   </section>
   <section class="pg-opening" aria-labelledby="ascend-phds">
-    <div class="pg-opening-label"><strong>Planned for 2027</strong>MSCA Doctoral Network</div>
+    <div class="pg-opening-label"><strong>Opening February 2027</strong>MSCA Doctoral Network</div>
     <div>
-      <h3 id="ascend-phds">ASCEND doctoral positions</h3>
-      <p>AI-accelerated modelling for clean energy and propulsion. Positions across the partner institutions will be listed here when recruitment opens.</p>
+      <h3 id="ascend-phds">ASCEND — two doctoral positions at Queen Mary</h3>
+      <p>AI-accelerated modelling of reactive flows for clean energy and sustainable propulsion, as part of the Horizon Europe ASCEND Doctoral Network.</p>
+      <p class="pg-details"><strong>Applications open:</strong> February 2027<br><strong>Start:</strong> September 2027</p>
+      <p>For recruitment enquiries: <a href="mailto:ascend-recruitment@qmul.ac.uk">ascend-recruitment@qmul.ac.uk</a>.</p>
     </div>
   </section>
 </div>

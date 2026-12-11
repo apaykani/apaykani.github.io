@@ -33,7 +33,7 @@ nav_order: 3
 
 Amin is Senior Lecturer in Sustainable Propulsion Systems at Queen Mary University of London and Research Lead of the Centre for Intelligent Transport. He studied Mechanical Engineering at the University of Tabriz (BSc 2007, MSc 2010) and completed his PhD in Automotive Engineering at the Iran University of Science and Technology in 2016. After industrial roles in engine development, he joined ETH Zürich as a postdoctoral researcher, before taking up a lectureship at the University of Hertfordshire in 2019 and moving to QMUL in 2023.
 
-His research integrates scientific machine learning with combustion physics to address energy conversion, emissions and transport decarbonisation. He has secured over £1.5M as Principal Investigator (PI) from EPSRC, the Royal Society, the Leverhulme Trust and Horizon Europe, and has published more than 70 peer-reviewed journal articles. He is an Associate Editor of _Frontiers in Mechanical Engineering_, a member of the EPSRC and UKRI Talent Peer Review Colleges, and an Innovate UK assessor.
+His research integrates scientific machine learning with combustion physics to address energy conversion, emissions and transport decarbonisation. He has secured over £1.5M as Principal Investigator (PI) from EPSRC, the Royal Society, the Leverhulme Trust and Horizon Europe, and has published more than 70 peer-reviewed journal articles. He is an Associate Editor of _Frontiers in Mechanical Engineering_ and the [_Proceedings of the Institution of Mechanical Engineers, Part A: Journal of Power and Energy_](https://journals.sagepub.com/home/pia), a member of the EPSRC and UKRI Talent Peer Review Colleges, and an Innovate UK assessor.
 
 ---
 
@@ -51,16 +51,6 @@ His research integrates scientific machine learning with combustion physics to a
   </div>
 </div>
 
-<div class="pg-person">
-  <div>
-    <img src="{{ '/assets/img/team-ustun.jpg' | relative_url }}" alt="Dr Cihat Emre Üstün" width="88" height="104">
-  </div>
-  <div>
-    <strong>Dr Cihat Emre Üstün</strong><br>
-    Data-driven modelling of liquid ammonia sprays · 2025–present
-  </div>
-</div>
-
 ---
 
 ## PhD students
@@ -71,7 +61,7 @@ His research integrates scientific machine learning with combustion physics to a
 
 ## Alumni
 
-**Dr Cihat Emre Üstün** — PhD, QMUL, 2025 · _now PDRA, Paykani Group_
+**Dr Cihat Emre Üstün** — PhD, QMUL, 2025; PDRA, 2025–November 2026 · _Data Scientist, Dataiku_
 
 **Dr Waruna Maddumage** — PhD, QMUL, 2025 · _Thermal Engineer, University of Nottingham_
 

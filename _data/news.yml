@@ -1,0 +1,80 @@
+# Group news, newest first. The homepage shows the first five; /news/ shows all.
+#
+# To add an item, copy the three lines below to the TOP of the list and edit them.
+# The day in the date is not displayed, so any day of the right month will do.
+# Text is Markdown: [link text](https://...), **bold**, *italic*.
+#
+# - date: 2027-01-15
+#   text: >-
+#     One or two sentences, written in the past tense.
+
+- date: 2026-12-15
+  text: >-
+    Amin Paykani received the
+    [Research and Innovation Excellence Award](https://www.seresearch.qmul.ac.uk/facultyawards/2026/)
+    from Queen Mary's Faculty of Science and Engineering.
+
+- date: 2026-12-01
+  text: >-
+    Amin Paykani was appointed Associate Editor of the
+    [*Proceedings of the Institution of Mechanical Engineers, Part A: Journal of Power and Energy*](https://journals.sagepub.com/home/pia).
+
+- date: 2026-11-15
+  text: >-
+    Amin Paykani served on the organising committee of the 2026 H<sub>2</sub> Summit in Cork, Ireland.
+
+- date: 2026-10-01
+  text: >-
+    Amin Paykani was promoted to **Reader in Sustainable Propulsion Systems** at Queen Mary University of London.
+
+- date: 2026-07-15
+  text: >-
+    Queen Mary will lead **ASCEND**, a €3.7M Horizon Europe MSCA Doctoral Network on
+    AI-accelerated modelling for clean energy and propulsion
+    ([announcement](https://www.sems.qmul.ac.uk/news/7518/queen-mary-to-lead-3-7m-european-doctoral-network-advancing-ai-accelerated-modelling-for-clean-energy-and-propulsion/)).
+
+- date: 2026-07-01
+  text: >-
+    The group announced the appointment of Dr Pourya Rahnama as a Postdoctoral Research Associate from
+    [Eindhoven University of Technology](https://www.tue.nl/en/).
+
+- date: 2026-06-15
+  text: >-
+    The Leverhulme Trust awarded a Research Project Grant for
+    *Understanding enhancement pathways of non-equilibrium reactive plasmas*.
+
+- date: 2026-03-15
+  text: >-
+    Postgraduate students presented at the Industrial Liaison Forum, where Mohammad Rahman
+    received a prize for an outstanding presentation.
+
+- date: 2026-01-01
+  text: Amin Paykani completed the Royal Society Leadership Effectiveness Programme at Imperial College Executive Education.
+
+- date: 2025-09-15
+  text: >-
+    Amin Paykani gave an invited seminar on machine learning for combustion modelling at the
+    [University of Alberta](https://www.ualberta.ca/), Canada.
+
+- date: 2025-08-01
+  text: Amin Paykani was promoted to Senior Lecturer in Sustainable Propulsion Systems.
+
+- date: 2025-07-15
+  text: >-
+    [*On-the-fly uncertainty-aware deep ensembles for stiff chemical kinetics*](https://doi.org/10.1016/j.proci.2025.105896)
+    was published in *Proceedings of the Combustion Institute*.
+
+- date: 2024-12-15
+  text: >-
+    Queen Mary hosted the
+    [Machine Learning for Combustion Meeting](https://sites.google.com/view/ml4combustion/home).
+
+- date: 2024-02-15
+  text: >-
+    Amin Paykani was appointed Research Lead of the
+    [Centre for Intelligent Transport](https://www.seresearch.qmul.ac.uk/cit/).
+
+- date: 2023-09-15
+  text: >-
+    Amin Paykani gave an invited talk, *Machine learning for laminar burning velocity prediction
+    in ammonia combustion*, at the Workshop on Ammonia Combustion Chemistry, Cardiff.

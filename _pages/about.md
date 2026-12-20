@@ -1,65 +1,63 @@
 ---
-layout: about
+layout: group
 title: Home
 permalink: /
-subtitle: >
-  Scientific AI &amp; Computational Engineering for Energy and Propulsion<br>
-  <a href="https://www.sems.qmul.ac.uk/">School of Engineering and Materials Science</a> ·
-  <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>
-profile: false
-news: false
-selected_papers: false
-social: false
+description: Scientific AI and computational engineering for energy and propulsion at Queen Mary University of London.
 ---
-
-<div class="pg-hero">
-  <div>
-    <p class="pg-lead">We combine physics-based simulation and scientific machine learning to study energy and propulsion systems.</p>
-    <p>Our research spans reactive flows, hydrogen and ammonia combustion, and the cooling of electric machines. We develop computational methods and test them against experiments, working with academic and industrial partners.</p>
+<section class="hero">
+  <div class="plume">
+    <canvas hidden aria-hidden="true"></canvas>
+    <button type="button" hidden aria-label="Pause flame animation"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="playing-icon" d="M5 4h3v12H5zm7 0h3v12h-3z"/><path class="paused-icon" d="M5 3v14l12-7z"/></svg></button>
   </div>
-  <figure class="pg-portrait">
-    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Dr Amin Paykani" width="240" height="274">
-    <figcaption><strong>Dr Amin Paykani</strong>Group lead<br><a href="{{ '/team/' | relative_url }}">Meet the team</a></figcaption>
-  </figure>
-</div>
-
-<section class="pg-section" aria-labelledby="research-themes">
-  <h2 id="research-themes">Research themes</h2>
-  <div class="pg-themes">
-    <div class="pg-theme">
-      <h3><a href="{{ '/research/#reactive-flows' | relative_url }}">Reactive flows and combustion</a></h3>
-      <p>Models of turbulence, chemistry and radiation, including plasma-assisted combustion.</p>
-    </div>
-    <div class="pg-theme">
-      <h3><a href="{{ '/research/#scientific-ml' | relative_url }}">Scientific machine learning</a></h3>
-      <p>Efficient models for stiff chemical kinetics, with physical constraints and uncertainty estimates.</p>
-    </div>
-    <div class="pg-theme">
-      <h3><a href="{{ '/research/#sustainable-fuels' | relative_url }}">Hydrogen and ammonia</a></h3>
-      <p>Combustion chemistry and spray behaviour for engines, turbines and aviation.</p>
-    </div>
-    <div class="pg-theme">
-      <h3><a href="{{ '/research/#thermal-management' | relative_url }}">Thermal management</a></h3>
-      <p>Cooling of electric machines through CFD, experiments and design optimisation.</p>
-    </div>
+  <script defer src="/assets/js/plume.js"></script>
+  <div class="wrap">
+    <p class="uni">Queen Mary University of London</p>
+    <h1>Scientific AI for energy<br> and propulsion</h1>
+    <p class="standfirst">We combine computational engineering, machine learning and experiments to study combustion, low-carbon fuels and electric motor cooling.</p>
+    <div class="actions"><a class="button" href="/research/">Explore our research</a><a class="lightlink" href="/join/">Open positions</a></div>
   </div>
 </section>
 
-<section class="pg-section" aria-labelledby="recent-news">
-  <h2 id="recent-news">Recent news</h2>
-  <div class="pg-news-scroll" role="region" aria-labelledby="recent-news" tabindex="0">
-    {% include group-news.html %}
+<section id="themes" class="wrap block themes">
+  <div class="rowhead"><h2>Research themes</h2><a href="/research/">All research</a></div>
+  <div class="theme-pair">
+    <a href="/research/#reactive-flows">
+      <img class="theme-diagram" src="/assets/img/reactive-flow-modelling.svg" width="1040" height="500" alt="Injector cross-section with a fuel spray, wrinkled flame fronts and a computational mesh leading to a neural network.">
+      <h3>Computational reactive flows and AI modelling</h3>
+      <p>We model how ammonia, hydrogen and methane burn. We study plasma-assisted combustion and liquid ammonia sprays, and use scientific machine learning to build reduced-order models of chemical kinetics.</p>
+    </a>
+    <a href="/research/#thermal-management">
+      <img class="theme-diagram" src="/assets/img/motor-cooling.svg" width="1040" height="500" alt="A single oil jet strikes the copper end windings and spreads into a thin film.">
+      <h3>Thermal management of electric motors</h3>
+      <p>We combine experiments and flow simulations to study how liquid jets and sprays cool electric motor windings. We use scientific machine learning to optimise nozzle design, placement and coolant flow rate.</p>
+    </a>
   </div>
-  <p class="pg-news-link"><a href="{{ '/news/' | relative_url }}">View full news archive</a></p>
 </section>
 
-<section class="pg-section" aria-labelledby="funding">
-  <h2 id="funding">Funding</h2>
-  <div class="pg-funders">
-    <img src="{{ '/assets/img/funder-epsrc.jpg' | relative_url }}" alt="EPSRC" loading="lazy">
-    <img src="{{ '/assets/img/funder-royal-society.jpg' | relative_url }}" alt="The Royal Society" loading="lazy">
-    <img src="{{ '/assets/img/funder-leverhulme.jpg' | relative_url }}" alt="The Leverhulme Trust" loading="lazy">
-    <img src="{{ '/assets/img/funder-horizon-europe.jpg' | relative_url }}" alt="Horizon Europe" loading="lazy">
+<section class="band">
+  <div class="wrap block leader">
+    <img src="/assets/img/prof_pic.jpg" alt="Dr Amin Paykani" width="240" height="274" loading="lazy">
+    <div>
+      <span class="kicker">Group lead</span>
+      <h2>Dr Amin Paykani</h2>
+      <p>Reader in Sustainable Propulsion Systems and Research Lead for the Centre for Intelligent Transport at Queen Mary University of London.</p>
+      <p>Our group works with academic and industrial partners to test predictions against experiments, from the speed of a flame to the temperature of a motor winding.</p>
+      <div class="actions"><a href="/team/">Meet the team</a><a href="/projects/">Our projects</a></div>
+    </div>
   </div>
-  <p class="pg-small">Our research is supported by EPSRC, the Royal Society, the Leverhulme Trust and Horizon Europe, alongside industrial partners.</p>
+</section>
+<section class="wrap block">
+  <div class="rowhead"><h2>Recent news</h2><a href="/news/">All news</a></div>
+  {% include recent.html limit=5 %}
+</section>
+<section class="funding">
+  <div class="wrap block">
+    <div class="rowhead"><h2>Research funders</h2><a href="/projects/">Funded projects</a></div>
+    <div class="logos">
+      <img src="/assets/img/funder-epsrc.jpg" alt="EPSRC" loading="lazy">
+      <img src="/assets/img/funder-royal-society.jpg" alt="The Royal Society" loading="lazy">
+      <img src="/assets/img/funder-leverhulme.jpg" alt="The Leverhulme Trust" loading="lazy">
+      <div class="pg-eu"><img src="/assets/img/eu-emblem.jpg" alt="European Union emblem" loading="lazy"><span>Funded by the European Union</span></div>
+    </div>
+  </div>
 </section>

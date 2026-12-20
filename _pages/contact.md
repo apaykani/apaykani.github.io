@@ -1,51 +1,21 @@
 ---
-layout: page
-permalink: /contact/
+layout: group
 title: Contact
-nav: true
-nav_order: 8
+description: For research collaborations, visits and student enquiries, contact Dr
+  Amin Paykani.
+permalink: /contact/
 ---
-
-## Dr Amin Paykani
-
-Senior Lecturer in Sustainable Propulsion Systems<br>
-Research Lead, [Centre for Intelligent Transport](https://www.seresearch.qmul.ac.uk/cit/)<br>
-Queen Mary University of London
-
-<p style="font-size:1.2rem; margin:1.25rem 0;">
-  <a href="mailto:a.paykani@qmul.ac.uk">
-    <strong>a.paykani@qmul.ac.uk</strong>
-  </a>
-</p>
-
-## Enquiries
-
-- **Research and industrial collaboration:** Please briefly outline
-  your research question, engineering challenge or proposed collaboration.
-
-- **PhD opportunities, fellowships and research visits:** Please see
-  [Join Us]({{ '/join/' | relative_url }}) for opportunities and enquiry guidance.
-
-- **Invited talks and media enquiries:** Please include the topic,
-  audience, proposed date and format.
-
-## Office and postal address
-
-Room 220, Engineering Building<br>
-School of Engineering and Materials Science<br>
-Queen Mary University of London<br>
-Mile End Road, London E1 4NS<br>
-United Kingdom
-
-Please contact me by email to arrange a visit.
-
-## Academic profiles
-
-[QMUL profile](https://www.sems.qmul.ac.uk/staff/a.paykani/) ·
-[Google Scholar](https://scholar.google.com/citations?user=PmNTn-IAAAAJ&hl=en) ·
-[ORCID](https://orcid.org/0000-0002-1344-5549) ·
-[LinkedIn](https://www.linkedin.com/in/aminpaykani/)
-
-## Elsewhere
-
-[Google Scholar](https://scholar.google.com/citations?user=PmNTn-IAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-1344-5549) · [QMUL staff profile](https://www.sems.qmul.ac.uk/staff/a.paykani/) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/)
+<div class="pagehead"><div class="wrap"><h1>Contact</h1><p>For research collaborations, visits and student enquiries, contact Dr Amin Paykani.</p></div></div>
+<div class="wrap inner plain">
+<h2>Dr Amin Paykani</h2>
+<p>Reader in Sustainable Propulsion Systems<br>Research Lead, <a href="https://www.seresearch.qmul.ac.uk/cit/">Centre for Intelligent Transport</a></p>
+<p><a class="button" href="mailto:a.paykani@qmul.ac.uk">a.paykani@qmul.ac.uk</a></p>
+<h2>Enquiries</h2>
+<p>For academic or industrial collaborations, send a brief outline of the question or engineering problem you would like to explore. For talks and media enquiries, include the topic, audience and date.</p>
+<p>For PhD positions, fellowships and research visits, see <a href="/join/">Join us</a>.</p>
+<h2>Office and postal address</h2>
+<p>Room 220, Engineering Building<br>School of Engineering and Materials Science<br>Queen Mary University of London<br>Mile End Road, London E1 4NS<br>United Kingdom</p>
+<p>Please email ahead to arrange a visit.</p>
+<h2>Academic profiles</h2>
+<p><a href="https://www.sems.qmul.ac.uk/staff/a.paykani/">QMUL profile</a> · <a href="https://scholar.google.com/citations?user=PmNTn-IAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0002-1344-5549">ORCID</a> · <a href="https://www.linkedin.com/in/aminpaykani/">LinkedIn</a></p>
+</div>

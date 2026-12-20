@@ -41,7 +41,7 @@ description: Scientific AI and computational engineering for energy and propulsi
       <span class="kicker">Group lead</span>
       <h2>Dr Amin Paykani</h2>
       <p>Reader in Sustainable Propulsion Systems and Research Lead for the Centre for Intelligent Transport at Queen Mary University of London.</p>
-      <p>Our group works with academic and industrial partners to test predictions against experiments, from the speed of a flame to the temperature of a motor winding.</p>
+      <p>Our group collaborates with academic and industrial partners to develop and validate predictive computational models, integrating physics-based simulations, data-driven methods and experimental measurements to advance the understanding of reactive flows and thermal transport in sustainable propulsion and energy systems.</p>
       <div class="actions"><a href="/team/">Meet the team</a><a href="/projects/">Our projects</a></div>
     </div>
   </div>

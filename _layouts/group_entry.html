@@ -1,0 +1,8 @@
+---
+---
+<div id="{{ entry.key }}" class="entry" data-year="{{ entry.year }}">
+  <h4>{{ entry.title }}</h4>
+  <p>{% for author in entry.author_array %}{% unless forloop.first %}, {% endunless %}{% if author.last == "Paykani" %}<strong>{% endif %}{% if author.last == "others" %}et al.{% else %}{{ author.first }} {{ author.last }}{% endif %}{% if author.last == "Paykani" %}</strong>{% endif %}{% endfor %}</p>
+  <p><em>{{ entry.journal | default: entry.booktitle }}</em> · {{ entry.year }}</p>
+  <a href="https://doi.org/{{ entry.doi }}">DOI</a>{% if entry.html %}<a href="{{ entry.html }}">Open access</a>{% endif %}
+</div>

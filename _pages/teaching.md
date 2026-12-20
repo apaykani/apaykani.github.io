@@ -1,23 +1,12 @@
 ---
-layout: page
-permalink: /teaching/
+layout: group
 title: Teaching
-nav: false
-nav_order: 5
+description: Undergraduate and postgraduate teaching at Queen Mary University of London.
+permalink: /teaching/
 ---
-
-I teach across undergraduate and postgraduate programmes in mechanical and aerospace engineering programmes, with an emphasis on research-led, inclusive delivery that strengthens students' learning outcomes and employability.
-
-**Aircraft Propulsion Systems** — EMS614U
-BEng · 2023–present
-
-**Fuels and Sustainability** — EMS604U
-BEng · 2025–present
-
-**Renewable Fuels** — EMS711U
-MSc · 2025–present
-
-**Extended Research Project** — EMS715P
-MSc · 2023–present
-
-**Project students:** I supervise MSc research projects each year in reactive flow simulation, machine learning for combustion, and thermal management. Contact me before the project selection deadline if you would like to discuss a topic.
+<div class="pagehead"><div class="wrap"><h1>Teaching</h1><p>Undergraduate and postgraduate teaching at Queen Mary University of London.</p></div></div>
+<div class="wrap inner plain">
+<h2>Undergraduate modules</h2><p>Aircraft Propulsion Systems · EMS614U<br>Fuels and Sustainability · EMS604U</p>
+<h2>Postgraduate modules</h2><p>Renewable Fuels · EMS711U<br>Extended Research Project · EMS715P</p>
+<h2>Student projects</h2><p>Dr Paykani supervises projects in reactive flow simulation, machine learning for combustion and thermal management. <a href="/contact/">Get in touch</a> before the project selection deadline to discuss a topic.</p>
+</div>

@@ -1,0 +1,5 @@
+<div class="news">
+{% for item in site.data.news limit: include.limit %}
+  <article><time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time><div>{{ item.text | markdownify }}</div></article>
+{% endfor %}
+</div>

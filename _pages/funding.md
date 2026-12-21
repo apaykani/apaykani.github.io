@@ -1,11 +1,10 @@
 ---
 layout: group
-title: Projects
-description: Current and forthcoming projects in combustion, scientific computing
-  and electric propulsion.
+title: Projects and funding
+description: Research grants, facilities and outcomes in combustion and electric propulsion.
 permalink: /projects/
 ---
-<div class="pagehead"><div class="wrap"><h1>Projects</h1><p>Current and forthcoming projects in combustion, scientific computing and electric propulsion.</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>Projects and funding</h1><p><a href="#current">Current and forthcoming projects</a> · <a href="#completed">Completed projects</a></p></div></div>
 <div class="wrap inner">
 {% comment %}
   One block per grant. Left column: funder and scheme. Right column: title, a sentence on the work, then the facts.
@@ -13,12 +12,13 @@ permalink: /projects/
   Completed grants can go in a second list under a "Completed" heading, using the same block.
 {% endcomment %}
 
+<h2 id="current">Current and forthcoming projects</h2>
 <div class="pg-list">
   <section class="pg-item" aria-labelledby="grant-ascend">
     <div class="pg-item-label"><strong>European Union</strong>Horizon Europe<br>MSCA Doctoral Network</div>
     <div>
       <h3 id="grant-ascend">ASCEND</h3>
-      <p>AI-accelerated modelling of reactive flows for clean energy and sustainable propulsion. Queen Mary coordinates the network, which brings together 12 doctoral researchers.</p>
+      <p>AI-accelerated modelling of reactive flows for clean energy and sustainable propulsion. Queen Mary coordinates the network, which will train 12 doctoral researchers.</p>
       <p class="pg-details"><strong>Role:</strong> Coordinator<br><strong>Project period:</strong> March 2027 to February 2031<br>
       <strong>Network funding:</strong> €3.7 million<br>
       <strong>Doctoral positions:</strong> applications open February 2027, starting September 2027 (<a href="/join/">Join us</a>)</p>
@@ -55,6 +55,32 @@ permalink: /projects/
     </div>
   </section>
 </div>
+
+<section class="past-work" aria-labelledby="completed">
+  <h2 id="completed">Completed projects</h2>
+  <article id="oil-rig" class="grant-story">
+    <div>
+      <p class="kicker">Royal Society Research Grant · 2023–2025</p>
+      <h3>Oil-jet cooling of electric motors</h3>
+      <p>Where should a jet of oil strike a motor winding to remove the most heat? This grant enabled us to build a test rig at Queen Mary University of London to study how oil reaches the copper end windings of electric traction motors.</p>
+      <p>We used the rig to investigate cooling with multiple nozzles. Alongside these experiments, we simulated how nozzle diameter, orientation and oil flow rate affect heat transfer.</p>
+      <p class="pg-small">Grant reference <strong>RGS&#92;R1&#92;231009</strong></p>
+      <p class="pg-details"><a href="/publications/oil-jets/">Multi-nozzle experiments</a> · <a href="/publications/cooling-design/">Oil-jet simulations</a></p>
+    </div>
+    <figure><a href="/assets/img/qmul-oil-rig.jpg"><img src="/assets/img/qmul-oil-rig.jpg" width="768" height="1024" loading="lazy" alt="Transparent cylindrical enclosure with oil supply lines and nozzle mounts on the motor test bench"></a><figcaption>Oil-jet cooling test rig at Queen Mary University of London.</figcaption></figure>
+  </article>
+  <article id="ammonia-ml" class="grant-story">
+    <div>
+      <p class="kicker">EPSRC New Investigator Award · 2021–2023</p>
+      <h3>Optimal fuel blends for ammonia fuelled thermal propulsion systems</h3>
+      <p>Ammonia burns slowly in air. How much does adding hydrogen change the speed of the flame? This award at the University of Hertfordshire laid the foundations for our work on machine learning for ammonia combustion.</p>
+      <p>We trained models to predict laminar burning velocity across different fuel blends and compared their predictions with published measurements. We later extended this approach to mixtures of ammonia, hydrogen and methane.</p>
+      <p class="pg-small">Principal investigator · Dr Amin Paykani<br>February 2021 – September 2023 · £204,704<br><a href="https://ukerc.rl.ac.uk/cgi-bin/ercri5.pl?GChoose=gregsum&amp;GRN=EP%2FT033800%2F1&amp;GrantOrg=37&amp;GrantRegion=9&amp;HTC=101E9C0C&amp;SHTC=54BC61D%3B">EP/T033800/1</a></p>
+      <p class="pg-details"><a href="https://doi.org/10.1016/j.egyai.2023.100270">Flame-speed study</a> · <a href="/software/#flame-speed">Data and models for ternary blends</a></p>
+    </div>
+    <figure><a href="/assets/img/ammonia-hydrogen-speed.png"><img src="/assets/img/ammonia-hydrogen-speed.png" width="872" height="658" loading="lazy" alt="The model curve follows the measured rise and fall in flame speed as the fuel-to-air ratio increases."></a><figcaption>Predicted flame speed (line) and published measurements (symbols) for a fuel blend with 40% hydrogen at 298 K and 1 atm. Üstün et al. (2023).</figcaption></figure>
+  </article>
+</section>
 
 <section class="pg-section" aria-labelledby="eu-acknowledgement">
   <h2 id="eu-acknowledgement">Acknowledgement</h2>

@@ -14,7 +14,7 @@ permalink: /team/
 <h2>Principal investigator</h2>
 
 <div class="pg-person pg-pi">
-  <img src="/assets/img/prof_pic.jpg" alt="Dr Amin Paykani" width="148" height="170">
+  <img src="/assets/img/prof_pic.jpg" alt="Dr Amin Paykani" width="192" height="219">
   <div>
     <h3><a href="/cv/">Dr Amin Paykani</a></h3>
     <p>Reader in Sustainable Propulsion Systems<br>
@@ -23,9 +23,9 @@ permalink: /team/
     <p class="pg-small">
       <a href="mailto:a.paykani@qmul.ac.uk">a.paykani@qmul.ac.uk</a> ·
       <a href="https://www.sems.qmul.ac.uk/staff/a.paykani/">QMUL profile</a> ·
-      <a href="https://scholar.google.com/citations?user=PmNTn-IAAAAJ&hl=en">Google Scholar</a> ·
+      <a href="https://scholar.google.com/citations?user=PmNTn-IAAAAJ&amp;hl=en">Google Scholar</a> ·
       <a href="https://orcid.org/0000-0002-1344-5549">ORCID</a> ·
-      <a href="https://www.linkedin.com/in/aminpaykani/">LinkedIn</a> · <a href="/cv/">Biography and CV</a>
+      <a href="https://www.linkedin.com/in/aminpaykani/">LinkedIn</a> · <a href="/cv/">Research, leadership and supervision</a>
     </p>
   </div>
 </div>

@@ -1,4 +1,4 @@
-# Group news, newest first. The homepage shows the first five; /news/ shows all.
+# Group news, newest first. The homepage and news archive use this list.
 #
 # To add an item, copy the three lines below to the TOP of the list and edit them.
 # The day in the date is not displayed, so any day of the right month will do.
@@ -19,6 +19,10 @@
     Amin Paykani was appointed Associate Editor of the
     [*Proceedings of the Institution of Mechanical Engineers, Part A: Journal of Power and Energy*](https://journals.sagepub.com/home/pia).
 
+- date: 2026-11-30
+  text: >-
+    Dr Cihat Emre Üstün completed his postdoctoral work with the group and moved to Dataiku as a Data Scientist. Explore his [chemical kinetics code and flame-speed models](/software/).
+
 - date: 2026-11-15
   text: >-
     Amin Paykani served on the organising committee of the 2026 H<sub>2</sub> Summit in Cork, Ireland.
@@ -26,6 +30,10 @@
 - date: 2026-10-01
   text: >-
     Amin Paykani was promoted to **Reader in Sustainable Propulsion Systems** at Queen Mary University of London.
+
+- date: 2026-09-01
+  text: >-
+    Dr Pourya Rahnama joined the group to study [plasma-assisted combustion](/projects/#grant-leverhulme) with support from the Leverhulme Trust.
 
 - date: 2026-07-15
   text: >-

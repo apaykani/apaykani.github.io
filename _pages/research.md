@@ -13,6 +13,7 @@ permalink: /research/
       <p id="sustainable-fuels">We study how ammonia, hydrogen and methane ignite and burn, both individually and in blends. Our simulations link chemical kinetics with turbulence and radiation. We also model how liquid ammonia breaks up into droplets after injection and how short plasma pulses change the reactions that govern ignition.</p>
       <p id="scientific-ml">Detailed chemical kinetics can account for much of the cost of a reacting flow simulation. We use scientific machine learning to develop reduced-order models that estimate reaction rates and quantify uncertainty. This helps us identify when to return to a detailed chemistry calculation.</p>
       <p class="pg-small"><strong>Projects</strong> · <a href="/projects/#grant-ascend">ASCEND</a> · <a href="/projects/#grant-leverhulme">Plasma-assisted combustion</a> · <a href="/projects/#grant-ispf">Ammonia sprays</a></p>
+      <p class="pg-small"><strong>Resources</strong> · <a href="/software/#de-chem">DE-Chem</a> · <a href="/software/#flame-speed">Flame-speed data and models</a></p>
       <details><summary>Related papers</summary>
         <ul>
           <li><a href="/publications/#ustun2025poci">Deep ensembles for stiff chemical kinetics</a> (2025)</li>

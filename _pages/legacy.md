@@ -1,6 +1,7 @@
 ---
 layout: group
 title: Funding
+sitemap: false
 description: See the current grants and research partnerships.
 permalink: /funding/
 ---

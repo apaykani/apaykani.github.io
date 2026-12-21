@@ -1,10 +1,10 @@
 ---
 layout: group
-title: Team
+title: People
 description: Meet the researchers and alumni of the Paykani Research Group.
 permalink: /team/
 ---
-<div class="pagehead"><div class="wrap"><h1>Team</h1><p>Meet the researchers and alumni of the Paykani Research Group.</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>People</h1><p>Meet the researchers and alumni of the Paykani Research Group.</p></div></div>
 <div class="wrap inner">
 {% comment %}
   To add a member, copy a "pg-person" block and edit it. Photos go in assets/img/ as team-surname.jpg,
@@ -16,7 +16,7 @@ permalink: /team/
 <div class="pg-person pg-pi">
   <img src="/assets/img/prof_pic.jpg" alt="Dr Amin Paykani" width="148" height="170">
   <div>
-    <h3>Dr Amin Paykani</h3>
+    <h3><a href="/cv/">Dr Amin Paykani</a></h3>
     <p>Reader in Sustainable Propulsion Systems<br>
     Research Lead, <a href="https://www.seresearch.qmul.ac.uk/cit/">Centre for Intelligent Transport</a></p>
     <p class="pg-small">CEng MIMechE FHEA</p>
@@ -25,14 +25,9 @@ permalink: /team/
       <a href="https://www.sems.qmul.ac.uk/staff/a.paykani/">QMUL profile</a> ·
       <a href="https://scholar.google.com/citations?user=PmNTn-IAAAAJ&hl=en">Google Scholar</a> ·
       <a href="https://orcid.org/0000-0002-1344-5549">ORCID</a> ·
-      <a href="https://www.linkedin.com/in/aminpaykani/">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/aminpaykani/">LinkedIn</a> · <a href="/cv/">Biography and CV</a>
     </p>
   </div>
-</div>
-
-<div class="pg-intro">
-  <p>Amin has been Reader in Sustainable Propulsion Systems at Queen Mary University of London since October 2026. He is also Research Lead for the Centre for Intelligent Transport. He studied Mechanical Engineering at the University of Tabriz (BSc 2007, MSc 2010) and completed his PhD in Automotive Engineering at the Iran University of Science and Technology in 2016. After industrial roles in engine development, he joined ETH Zürich as a postdoctoral researcher, before taking up a lectureship at the University of Hertfordshire in 2019 and moving to QMUL in 2023.</p>
-  <p>He combines scientific machine learning with combustion physics to study energy conversion and emissions. He coordinates ASCEND, a European doctoral network on modelling reactive flows. He has published more than 70 peer-reviewed journal articles, and his work is <a href="/projects/">funded</a> by EPSRC, the Royal Society, the Leverhulme Trust and the European Union. He is an Associate Editor of <em>Frontiers in Mechanical Engineering</em> and the <a href="https://journals.sagepub.com/home/pia"><em>Proceedings of the Institution of Mechanical Engineers, Part A: Journal of Power and Energy</em></a>, a member of the EPSRC and UKRI Talent Peer Review Colleges, and an Innovate UK assessor.</p>
 </div>
 
 <section class="pg-section" aria-labelledby="postdocs">

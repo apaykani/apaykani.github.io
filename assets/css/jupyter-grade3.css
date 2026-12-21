@@ -1,4 +1,12 @@
 /* From https://github.com/dunovank/jupyter-themes/blob/master/jupyterthemes/styles/compiled/grade3.css */
+div#notebook {
+  font-family: sans-serif;
+  font-size: 13pt;
+  line-height: 170%;
+  color: #303030;
+  -webkit-font-smoothing: antialiased !important;
+  padding-top: 25px !important;
+}
 
 body,
 div.body {
@@ -102,6 +110,12 @@ ul#tabs a {
   color: #828892;
 }
 
+div#notebook {
+  font-family: sans-serif;
+  font-size: 13pt;
+  padding-top: 4px;
+}
+
 .container {
   width: 980px;
   margin-right: auto;
@@ -117,14 +131,6 @@ ul#tabs a {
 
 .navbar {
   border: none;
-}
-
-.navbar-nav > li > .dropdown-menu {
-  margin-top: 0px;
-}
-
-.navbar-nav {
-  margin: 0;
 }
 
 @-webkit-keyframes pulsate {

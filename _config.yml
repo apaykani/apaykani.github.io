@@ -207,6 +207,19 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  # Ignore misplaced top-level copies left over from the web upload.
+  - news.yml
+  - group.html
+  - about.md
+  - cv.md
+  - funding.md
+  - legacy.md
+  - research.md
+  - team.md
+  - group.css
+  - ammonia-hydrogen-speed.png
+  - qmul-oil-jets.jpg
+  - qmul-oil-rig.jpg
   - assets/pdf/Amin-Paykani-CV.pdf
   - assets/pdf/example_pdf.pdf
   - assets/img/rhino.png

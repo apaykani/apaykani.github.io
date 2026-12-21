@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title }} · Paykani Research Group</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta property="og:image" content="https://apaykani.github.io/assets/img/og-card.png">
+  <link rel="icon" href="/assets/img/paykani-p.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/css/group.css">
+  <script>try{if(localStorage.getItem('paykani-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <script defer src="/assets/js/group.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="wrap top">
+    <a class="brand" aria-label="Paykani Research Group home" href="/"><span class="mark"></span>Paykani Research Group</a>
+    <nav aria-label="Main" id="menu">
+      <a href="/research/">Research</a><a href="/team/">People</a><a href="/publications/">Publications</a><a href="/software/">Software &amp; Data</a><a href="/projects/">Projects</a><a href="/join/">Join us</a><a href="/contact/">Contact</a>
+    </nav>
+    <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3 9.1 9.1 0 1 0 21 13Z"/></svg></button>
+    <button type="button" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5H22M2 12H22M2 19H22"/></svg></button>
+  </div>
+</header>
+<main id="main">{{ content }}</main>
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" aria-label="Paykani Research Group home" href="/"><span class="mark"></span>Paykani Research Group</a>
+    <p><a href="https://www.sems.qmul.ac.uk/">School of Engineering and Materials Science</a><br><a href="https://www.qmul.ac.uk/">Queen Mary University of London</a></p></div>
+    <div><strong>Group</strong><a href="/team/">People</a><a href="/cv/">Principal investigator</a><a href="/news/">News</a><a href="/teaching/">Teaching</a></div>
+    <div><strong>Research</strong><a href="/projects/">Projects</a><a href="/publications/">Publications</a><a href="/software/">Software &amp; Data</a><a href="https://scholar.google.com/citations?user=PmNTn-IAAAAJ&amp;hl=en">Google Scholar</a></div>
+    <div><strong>Get in touch</strong><a href="/join/">Join us</a><a href="/contact/">Contact</a><a href="mailto:a.paykani@qmul.ac.uk">a.paykani@qmul.ac.uk</a></div>
+  </div>
+  <div class="wrap credits">© 2026 Amin Paykani <span>London, United Kingdom</span></div>
+</footer>
+</body>
+</html>

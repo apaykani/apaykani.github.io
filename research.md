@@ -1,17 +1,19 @@
 ---
 layout: group
 title: Research
-description: We combine simulations and experiments to study flames, fuels and the
-  cooling of electric machines.
 permalink: /research/
+description: We combine experiments, physics-based modelling and scientific machine learning to study how low- and zero-carbon fuels burn and how oil jets and sprays cool electric machines.
 ---
-<div class="pagehead"><div class="wrap"><h1>Research</h1><p>We combine simulations and experiments to study flames, fuels and the cooling of electric machines.</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>Research</h1><p>We combine experiments, physics-based modelling and scientific machine learning to study how low- and zero-carbon fuels burn and how oil jets and sprays cool electric machines.</p></div></div>
 <div class="wrap inner research-overview">
   <section class="pg-research" id="reactive-flows" aria-labelledby="reactive-title">
     <div class="pg-research-text">
-      <h2 id="reactive-title">Computational reactive flows and AI modelling</h2>
-      <p id="sustainable-fuels">We study how ammonia, hydrogen and methane ignite and burn, both individually and in blends. Our simulations link chemical kinetics with turbulence and radiation. We also model how liquid ammonia breaks up into droplets after injection and how short plasma pulses change the reactions that govern ignition.</p>
-      <p id="scientific-ml">Detailed chemical kinetics can account for much of the cost of a reacting flow simulation. We use scientific machine learning to develop reduced-order models that estimate reaction rates and quantify uncertainty. This helps us identify when to return to a detailed chemistry calculation.</p>
+      <h2 id="reactive-title">Combustion and reactive flows</h2>
+      <p id="sustainable-fuels">We study how ammonia and hydrogen ignite and how flames propagate through mixtures of these fuels with air. To interpret flame speed measurements, we model the expansion of spherical flames. We showed how <a href="/publications/#faghih2023cnf">radiative heat loss</a> affects the inferred laminar burning velocity and developed a correction for ammonia–air flames.</p>
+      <p id="scientific-ml">To predict laminar burning velocities across a wider range of fuel compositions, pressures and temperatures, we combined <a href="/publications/#ustun2023energyai">experimental data with detailed flame simulations</a>. We then extended this work to <a href="/publications/fuel-blends/">blends of ammonia, hydrogen and methane</a>. Our neural network predicted laminar burning velocity with a mean absolute error of 2.29 cm/s on the test set. In our benchmark, the trained network made about 11,000 predictions in the time the one-dimensional flame solver took to make one.</p>
+      <p>We also use machine learning to accelerate the chemistry calculations within reacting flow simulations. Building on our work with <a href="/publications/#ustun2024ijhe">Gaussian processes for hydrogen autoignition</a>, we developed <a href="/publications/chemical-kinetics/">ensembles of neural networks</a> that estimate uncertainty as they advance the chemical state. In zero-dimensional tests, the mean speed-up relative to CVODE was 9.4× for hydrogen–air and 7.2× for ammonia–hydrogen–air.</p>
+      <p>For liquid ammonia, spray formation influences how the fuel mixes with air before ignition. With Kyushu University, we are developing <a href="/projects/#grant-ispf">surrogate models for directly injected ammonia sprays</a> to predict spray behaviour from limited experimental and simulation data.</p>
+      <p>With the York Plasma Institute, we study <a href="/projects/#grant-leverhulme">plasma-assisted combustion</a>. We investigate how short electrical pulses alter the chemical pathways that lead to ignition in hydrogen and ammonia–hydrogen mixtures.</p>
       <p class="pg-small"><strong>Projects</strong> · <a href="/projects/#grant-ascend">ASCEND</a> · <a href="/projects/#grant-leverhulme">Plasma-assisted combustion</a> · <a href="/projects/#grant-ispf">Ammonia sprays</a> · <a href="/projects/#ammonia-ml">Ammonia fuel blends</a></p>
       <p class="pg-small"><strong>Resources</strong> · <a href="/software/#de-chem">DE-Chem</a> · <a href="/software/#flame-speed">Flame-speed data and models</a></p>
       <details><summary>Related papers</summary>
@@ -30,9 +32,10 @@ permalink: /research/
   </section>
   <section class="pg-section pg-research" id="thermal-management" aria-labelledby="thermal-title">
     <div class="pg-research-text">
-      <h2 id="thermal-title">Thermal management of electric motors</h2>
-      <p>How can we cool the hottest parts of an electric motor without increasing the power needed to circulate the coolant? We study direct liquid cooling of the copper end windings in high-power traction motors.</p>
-      <p>We combine computational fluid dynamics with experiments to compare oil jets and sprays. We examine how nozzle geometry, spacing and angle affect the distribution of oil across the windings. Scientific machine learning helps us explore these design choices and optimise heat removal for a given coolant flow rate.</p>
+      <h2 id="thermal-title">Oil cooling of electric motors</h2>
+      <p>We study direct oil cooling of the copper end windings in high-power-density electric motors. Our aim is to remove more heat from the hottest parts of the windings without increasing the power needed to circulate the oil.</p>
+      <p>We combine experiments with computational fluid dynamics to determine how nozzle geometry, spacing and angle affect oil coverage and local heat transfer. In <a href="/publications/cooling-design/">simulations of hairpin windings</a>, a 2 mm axial jet achieved a higher heat transfer coefficient than a radial jet at an oil flow rate of 0.75 kg/min. The preferred orientation varied with operating conditions.</p>
+      <p>We use scientific machine learning to build surrogate models that allow us to compare nozzle arrangements and oil flow rates without running a full simulation for each design. Quantifying uncertainty in the predicted cooling performance helps us identify which designs need further testing.</p>
       <p class="pg-small"><strong>Projects</strong> · <a href="/projects/#oil-rig">QMUL oil-jet test rig</a> · <a href="/projects/#grant-idla">Electric motor cooling with Dyson and EPSRC</a></p>
       <details><summary>Related papers</summary>
         <ul>

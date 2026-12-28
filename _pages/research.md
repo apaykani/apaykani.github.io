@@ -2,17 +2,18 @@
 layout: group
 title: Research
 permalink: /research/
-description: Our research connects chemical kinetics, fluid mechanics and heat transfer. We use experiments and detailed simulations to develop and test models for combustion and electric machine cooling.
+description: We combine experiments, physics-based modelling and scientific machine learning to study how low- and zero-carbon fuels burn and how oil jets and sprays cool electric machines.
 ---
-<div class="pagehead"><div class="wrap"><h1>Research</h1><p>Our research connects chemical kinetics, fluid mechanics and heat transfer. We use experiments and detailed simulations to develop and test models for combustion and electric machine cooling.</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>Research</h1><p>We combine experiments, physics-based modelling and scientific machine learning to study how low- and zero-carbon fuels burn and how oil jets and sprays cool electric machines.</p></div></div>
 <div class="wrap inner research-overview">
   <section class="pg-research" id="reactive-flows" aria-labelledby="reactive-title">
     <div class="pg-research-text">
       <h2 id="reactive-title">Combustion and reactive flows</h2>
-      <p id="sustainable-fuels">We investigate how fuel composition, temperature and pressure affect ignition delay and laminar burning velocity in ammonia and hydrogen mixtures. In a study of <a href="/publications/fuel-blends/">ammonia, hydrogen and methane blends</a>, we identified compositions with flame speeds comparable to that of a stoichiometric methane–air flame.</p>
-      <p>Our spray models describe how a liquid ammonia jet breaks up into droplets after injection. In our work on plasma-assisted combustion, we study how short electrical pulses alter the chemical pathways that govern ignition in hydrogen and ammonia mixtures.</p>
-      <p id="scientific-ml">Solving detailed chemical kinetics can account for much of the cost of a reacting flow simulation. We develop reduced-order models and machine learning surrogates to accelerate these calculations. We use uncertainty estimates to decide when to switch back to the detailed solver.</p>
-      <p>In tests on hydrogen and ammonia–hydrogen mixtures, our <a href="/publications/chemical-kinetics/">ensemble of neural networks</a> ran up to 9.4 times as fast as the CVODE solver while estimating uncertainty in its predictions.</p>
+      <p id="sustainable-fuels">We study how ammonia and hydrogen ignite and how flames propagate through mixtures of these fuels with air. To interpret flame speed measurements, we model the expansion of spherical flames. We showed how <a href="/publications/#faghih2023cnf">radiative heat loss</a> affects the inferred laminar burning velocity and developed a correction for ammonia–air flames.</p>
+      <p id="scientific-ml">To predict laminar burning velocities across a wider range of fuel compositions, pressures and temperatures, we combined <a href="/publications/#ustun2023energyai">experimental data with detailed flame simulations</a>. We then extended this work to <a href="/publications/fuel-blends/">blends of ammonia, hydrogen and methane</a>. On the test set, our neural network achieved a mean absolute error of 2.29 cm/s. Once trained, it made predictions about 11,000 times as fast as the one-dimensional flame solver.</p>
+      <p>We also use machine learning to accelerate the chemistry calculations within reacting flow simulations. Building on our work with <a href="/publications/#ustun2024ijhe">Gaussian processes for hydrogen autoignition</a>, we developed <a href="/publications/chemical-kinetics/">ensembles of neural networks</a> that estimate uncertainty as they advance the chemical state. In zero-dimensional tests, the mean speed-up relative to CVODE was 9.4× for hydrogen–air and 7.2× for ammonia–hydrogen–air.</p>
+      <p>For liquid ammonia, spray formation influences how the fuel mixes with air before ignition. With Kyushu University, we are developing <a href="/projects/#grant-ispf">surrogate models for directly injected ammonia sprays</a> to predict spray behaviour from limited experimental and simulation data.</p>
+      <p>With the York Plasma Institute, we study <a href="/projects/#grant-leverhulme">plasma-assisted combustion</a>. We investigate how short electrical pulses alter the chemical pathways that lead to ignition in hydrogen and ammonia–hydrogen mixtures.</p>
       <p class="pg-small"><strong>Projects</strong> · <a href="/projects/#grant-ascend">ASCEND</a> · <a href="/projects/#grant-leverhulme">Plasma-assisted combustion</a> · <a href="/projects/#grant-ispf">Ammonia sprays</a> · <a href="/projects/#ammonia-ml">Ammonia fuel blends</a></p>
       <p class="pg-small"><strong>Resources</strong> · <a href="/software/#de-chem">DE-Chem</a> · <a href="/software/#flame-speed">Flame-speed data and models</a></p>
       <details><summary>Related papers</summary>

@@ -18,10 +18,10 @@ permalink: /projects/
     <div class="pg-item-label"><strong>European Union</strong>Horizon Europe<br>MSCA Doctoral Network</div>
     <div>
       <h3 id="grant-ascend">ASCEND</h3>
-      <p>AI-accelerated modelling of reactive flows for clean energy and sustainable propulsion. Queen Mary coordinates the network, which will train 12 doctoral researchers.</p>
+      <p>Queen Mary coordinates ASCEND (Next-Generation Accelerated and Scalable Modelling Frameworks for Chemically Reactive Flows). The network will train 12 doctoral researchers to use AI and high-performance computing to model reactive flows for clean energy and propulsion.</p>
       <p class="pg-details"><strong>Role:</strong> Coordinator<br><strong>Project period:</strong> March 2027 to February 2031<br>
       <strong>Network funding:</strong> €3.7 million<br>
-      <strong>Doctoral positions:</strong> applications open February 2027, starting September 2027 (<a href="/join/">Join us</a>)</p>
+      <strong>Doctoral positions:</strong> applications open February 2027, starting September 2027 (<a href="/join/#ascend-phds">two positions at Queen Mary</a>)</p>
       <p class="pg-details"><a href="https://www.sems.qmul.ac.uk/news/7518/queen-mary-to-lead-3-7m-european-doctoral-network-advancing-ai-accelerated-modelling-for-clean-energy-and-propulsion/">Queen Mary announcement</a></p>
     </div>
   </section>
@@ -39,10 +39,10 @@ permalink: /projects/
   <section class="pg-item" aria-labelledby="grant-idla">
     <div class="pg-item-label"><strong>EPSRC</strong>Industrial Doctoral Landscape Award<br>with Dyson Technology</div>
     <div>
-      <h3 id="grant-idla">Machine learning-driven thermal optimisation for high-power-density electric motors</h3>
+      <h3 id="grant-idla">Machine Learning-Driven Thermal Optimisation for High-Power Density Electric Motors</h3>
       <p>A four-year PhD studentship combining experiments, CFD and physics-informed machine learning to develop direct oil-cooling of electric motor windings.</p>
       <p class="pg-details"><strong>Role:</strong> Principal investigator<br>
-      <strong>Start:</strong> October 2027 (<a href="/join/">Join us</a>)</p>
+      <strong>Start:</strong> October 2027 (<a href="/join/#dyson-phd">PhD details</a>)</p>
     </div>
   </section>
 

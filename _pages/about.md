@@ -49,5 +49,51 @@ description: Our research focuses on combustion modelling for low- and zero-carb
 
 <section class="wrap block updates">
   <div class="rowhead"><h2>Recent news</h2><a href="/news/">All news</a></div>
-  {% include recent.html limit=4 %}
+  <div class="news-scroll" role="region" aria-label="Recent news, newest first" id="news-feed" tabindex="0">
+    {% include recent.html %}
+  </div>
+  <div class="actions" id="news-controls" hidden style="display:none">
+    <button type="button" aria-controls="news-feed" data-step="-1" style="color:var(--teal);min-height:44px"><span aria-hidden="true">↑</span> Newer updates</button>
+    <button type="button" aria-controls="news-feed" data-step="1" style="color:var(--teal);min-height:44px">Older updates <span aria-hidden="true">↓</span></button>
+  </div>
+  <script>
+  (() => {
+    const feed = document.getElementById('news-feed');
+    const controls = document.getElementById('news-controls');
+    const [up, down] = controls.querySelectorAll('button');
+    const refresh = () => {
+      const end = feed.scrollHeight - feed.clientHeight;
+      controls.hidden = end <= 1;
+      controls.style.display = controls.hidden ? 'none' : 'flex';
+      up.disabled = feed.scrollTop <= 1;
+      down.disabled = feed.scrollTop >= end - 1;
+      for (const button of [up, down]) button.style.opacity = button.disabled ? '0.75' : '1';
+    };
+    for (const button of [up, down]) {
+      button.addEventListener('click', () => {
+        feed.scrollBy({
+          top: Number(button.dataset.step) * Math.max(1, feed.clientHeight - 48),
+          behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+        });
+      });
+    }
+    feed.addEventListener('scroll', refresh, {passive:true});
+    window.addEventListener('resize', refresh);
+    window.addEventListener('load', refresh);
+    if (document.fonts) document.fonts.ready.then(refresh);
+    refresh();
+  })();
+  </script>
+</section>
+
+<section class="funding">
+  <div class="wrap block">
+    <div class="rowhead"><h2>Research funders</h2><a href="/projects/">Funded projects</a></div>
+    <div class="logos">
+      <img src="/assets/img/funder-epsrc.jpg" alt="EPSRC" loading="lazy">
+      <img src="/assets/img/funder-royal-society.jpg" alt="The Royal Society" loading="lazy">
+      <img src="/assets/img/funder-leverhulme.jpg" alt="The Leverhulme Trust" loading="lazy">
+      <div class="pg-eu"><img src="/assets/img/eu-emblem.jpg" alt="European Union emblem" loading="lazy"><span>Funded by the European Union</span></div>
+    </div>
+  </div>
 </section>

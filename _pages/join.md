@@ -18,8 +18,9 @@ permalink: /join/
       <h3 id="quantum-phd">Quantum Computing and AI for Nonlinear Dynamics</h3>
       <p>Physics-informed AI and hybrid quantum–classical methods for nonlinear systems, using hydrogen and ammonia chemical kinetics as test cases.</p>
       <p class="pg-details"><strong>Start:</strong> September 2027<br><strong>Deadline:</strong> 27 January 2027, 16:00 GMT · Ref. SEMS-PHD-738</p>
-      <p class="pg-details">For eligible Chinese applicants. Queen Mary covers tuition fees; living-cost support is conditional on securing a CSC scholarship.</p>
-      <p><a href="https://www.sems.qmul.ac.uk/research/studentships/738/quantum-computing-and-ai-for-nonlinear-dynamics">Project details and how to apply</a></p>
+      <p class="pg-details">For eligible Chinese applicants. Queen Mary covers tuition fees. Living-cost support depends on securing a CSC scholarship.</p>
+      <p><a href="https://www.qmul.ac.uk/sems/phd-research-studentships/#:~:text=Quantum%20Computing%20and%20AI%20for%20Nonlinear%20Dynamics">Project details on the SEMS studentships page</a> · <a href="https://www.qmul.ac.uk/postgraduate/research/applying-for-a-research-degree/">Apply through Queen Mary</a></p>
+      <p class="pg-details">Select full-time Mechanical Engineering for September entry and quote SEMS-PHD-738.</p>
     </div>
   </section>
   <section class="pg-item" aria-labelledby="dyson-phd">
